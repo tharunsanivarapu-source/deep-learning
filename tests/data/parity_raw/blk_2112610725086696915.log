@@ -1,0 +1,30 @@
+081109 211633 1720 INFO dfs.DataNode$DataXceiver: Receiving block blk_2112610725086696915 src: /10.250.7.32:47362 dest: /10.250.7.32:50010
+081109 211633 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001602_0/part-01602. blk_2112610725086696915
+081109 211634 1682 INFO dfs.DataNode$DataXceiver: Receiving block blk_2112610725086696915 src: /10.250.7.32:50872 dest: /10.250.7.32:50010
+081109 211635 1751 INFO dfs.DataNode$DataXceiver: Receiving block blk_2112610725086696915 src: /10.251.214.18:48980 dest: /10.251.214.18:50010
+081109 211718 1683 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_2112610725086696915 terminating
+081109 211718 1683 INFO dfs.DataNode$PacketResponder: Received block blk_2112610725086696915 of size 67108864 from /10.250.7.32
+081109 211718 1722 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_2112610725086696915 terminating
+081109 211718 1722 INFO dfs.DataNode$PacketResponder: Received block blk_2112610725086696915 of size 67108864 from /10.250.7.32
+081109 211718 1754 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_2112610725086696915 terminating
+081109 211718 1754 INFO dfs.DataNode$PacketResponder: Received block blk_2112610725086696915 of size 67108864 from /10.251.214.18
+081109 211718 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.214.18:50010 is added to blk_2112610725086696915 size 67108864
+081109 211718 32 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.7.32:50010 is added to blk_2112610725086696915 size 67108864
+081109 211718 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.203.149:50010 is added to blk_2112610725086696915 size 67108864
+081109 213850 2570 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.251.90.134:
+081109 221842 13 INFO dfs.DataBlockScanner: Verification succeeded for blk_2112610725086696915
+081109 223637 3734 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.251.127.47:
+081109 223646 3735 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.251.91.229:
+081109 223648 3599 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.251.29.239:
+081109 223702 3600 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.250.19.227:
+081109 223702 3601 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.251.202.209:
+081109 223704 3742 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.251.203.149:
+081109 223706 3602 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.251.73.188:
+081109 223711 3571 INFO dfs.DataNode$DataXceiver: 10.251.214.18:50010 Served block blk_2112610725086696915 to /10.251.214.18
+081109 223713 3577 WARN dfs.DataNode$DataXceiver: 10.251.214.18:50010:Got exception while serving blk_2112610725086696915 to /10.251.90.81:
+081109 223729 3606 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.250.7.32:
+081109 223729 3751 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.251.39.144:
+081109 223732 3578 WARN dfs.DataNode$DataXceiver: 10.251.214.18:50010:Got exception while serving blk_2112610725086696915 to /10.251.201.204:
+081109 223734 3611 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.250.19.16:
+081109 223738 3612 WARN dfs.DataNode$DataXceiver: 10.250.7.32:50010:Got exception while serving blk_2112610725086696915 to /10.250.7.32:
+081109 223738 3752 WARN dfs.DataNode$DataXceiver: 10.251.203.149:50010:Got exception while serving blk_2112610725086696915 to /10.250.14.38:

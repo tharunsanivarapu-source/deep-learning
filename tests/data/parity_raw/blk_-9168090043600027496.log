@@ -1,0 +1,4 @@
+081109 212219 1883 INFO dfs.DataNode$DataXceiver: Receiving block blk_-9168090043600027496 src: /10.251.30.134:59376 dest: /10.251.30.134:50010
+081109 212219 1942 INFO dfs.DataNode$DataXceiver: Receiving block blk_-9168090043600027496 src: /10.251.30.134:39788 dest: /10.251.30.134:50010
+081109 212219 32 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001666_0/part-01666. blk_-9168090043600027496
+081109 212222 1883 INFO dfs.DataNode$DataXceiver: writeBlock blk_-9168090043600027496 received exception java.io.IOException: Could not read from stream

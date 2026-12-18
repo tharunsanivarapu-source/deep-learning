@@ -1,0 +1,2 @@
+081109 212241 1951 INFO dfs.DataNode$DataXceiver: Receiving block blk_3116181370470051991 src: /10.250.7.146:47936 dest: /10.250.7.146:50010
+081109 212241 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001826_0/part-01826. blk_3116181370470051991

@@ -1,0 +1,2 @@
+081109 211318 1615 INFO dfs.DataNode$DataXceiver: Receiving block blk_5771931170787964230 src: /10.251.111.130:36728 dest: /10.251.111.130:50010
+081109 211318 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001239_0/part-01239. blk_5771931170787964230

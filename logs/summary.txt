@@ -1,0 +1,37 @@
+Environment: Python 3.13.18, torch 2.15.0+cu132, x86_64, torch threads = 1
+
+[1] PARITY  n=100 validation blocks (30 anomalous)  max |notebook - flask| = 2.384e-07  decisions agree 100/100  (tolerance 1e-5) -> PASS
+
+[2] UNSEEN INPUTS
+    block                      group                           truth    events unk   score  thresh decision ok
+    blk_-7700000000000000002   constructed (not from HDFS_v1)  anomaly       8   0   5.493   3.373 anomaly  Y
+    blk_7700000000000000003    constructed (not from HDFS_v1)  anomaly       6   1   4.954   3.373 anomaly  Y
+    blk_7700000000000000001    constructed (not from HDFS_v1)  normal       13   0   1.938   3.373 normal   Y
+    blk_-875258379733599572    HDFS_v1 after line 600k         anomaly      27   0   6.172   3.373 anomaly  Y
+    blk_4037529514678088087    HDFS_v1 after line 600k         anomaly      14   0   6.039   3.373 anomaly  Y
+    blk_5611826472019620235    HDFS_v1 after line 600k         anomaly       4   0   5.758   3.373 anomaly  Y
+    blk_-6891208874033407877   HDFS_v1 after line 600k         normal       13   0   1.791   3.373 normal   Y
+    blk_-858136030033263278    HDFS_v1 after line 600k         normal       14   0   3.460   3.373 anomaly  N
+    blk_-8649287008526391755   HDFS_v1 after line 600k         normal       22   0   2.781   3.373 normal   Y
+    constructed (not from HDFS_v1): 3/3 correct
+    HDFS_v1 after line 600k: 5/6 correct
+
+[3] INVALID INPUTS
+    empty JSON text                HTTP 400  REJECTED  No log text supplied (empty input).
+    whitespace-only text           HTTP 400  REJECTED  No log text supplied (empty input).
+    JSON text is a number          HTTP 400  REJECTED  No log text supplied (empty input).
+    JSON without 'text' key        HTTP 400  REJECTED  No log text supplied (empty input).
+    malformed JSON body            HTTP 400  REJECTED  No log text supplied (empty input).
+    non-HDFS text (Apache log)     HTTP 422  REJECTED  No line matches the HDFS log format 'yymmdd HHMMSS pid LEVEL component: message'.
+    HDFS lines without block IDs   HTTP 422  REJECTED  No HDFS block IDs (blk_...) found in the input.
+    upload with .csv extension     HTTP 415  REJECTED  Only .log or .txt files are accepted.
+    binary upload named .log       HTTP 415  REJECTED  File is not UTF-8 text.
+    upload over 25 MB              HTTP 413  REJECTED  Upload larger than 25 MB.
+    no text and no file            HTTP 400  REJECTED  No log text supplied (empty input).
+    over 200,000 lines             HTTP 413  REJECTED  Too many lines (200001 > 200000).
+    rejected: 12/12
+
+[4] CPU LATENCY  (100 calls, 1 torch thread, one block of 16 log lines)
+    end_to_end_flask_request   mean   1.095 ms | p50   1.031 | p95   1.422
+    server_side_predict        mean   0.711 ms | p50   0.672 | p95   0.898
+    lstm_scoring_only          mean   0.157 ms | p50   0.136 | p95   0.233

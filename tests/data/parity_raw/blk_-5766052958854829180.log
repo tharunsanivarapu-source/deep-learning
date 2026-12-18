@@ -1,0 +1,29 @@
+081109 211310 1559 INFO dfs.DataNode$DataXceiver: Receiving block blk_-5766052958854829180 src: /10.251.91.159:55937 dest: /10.251.91.159:50010
+081109 211310 1605 INFO dfs.DataNode$DataXceiver: Receiving block blk_-5766052958854829180 src: /10.251.91.159:33658 dest: /10.251.91.159:50010
+081109 211310 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001572_0/part-01572. blk_-5766052958854829180
+081109 211311 1636 INFO dfs.DataNode$DataXceiver: Receiving block blk_-5766052958854829180 src: /10.250.6.223:44502 dest: /10.250.6.223:50010
+081109 211403 1560 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_-5766052958854829180 terminating
+081109 211403 1560 INFO dfs.DataNode$PacketResponder: Received block blk_-5766052958854829180 of size 67108864 from /10.251.91.159
+081109 211403 1606 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-5766052958854829180 terminating
+081109 211403 1606 INFO dfs.DataNode$PacketResponder: Received block blk_-5766052958854829180 of size 67108864 from /10.251.91.159
+081109 211403 1637 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-5766052958854829180 terminating
+081109 211403 1637 INFO dfs.DataNode$PacketResponder: Received block blk_-5766052958854829180 of size 67108864 from /10.250.6.223
+081109 211403 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.123.20:50010 is added to blk_-5766052958854829180 size 67108864
+081109 211403 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.91.159:50010 is added to blk_-5766052958854829180 size 67108864
+081109 211403 31 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.6.223:50010 is added to blk_-5766052958854829180 size 67108864
+081109 213852 2515 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.91.159:
+081109 223531 3604 WARN dfs.DataNode$DataXceiver: 10.250.6.223:50010:Got exception while serving blk_-5766052958854829180 to /10.251.126.227:
+081109 223536 3672 WARN dfs.DataNode$DataXceiver: 10.251.123.20:50010:Got exception while serving blk_-5766052958854829180 to /10.251.39.192:
+081109 223540 3673 WARN dfs.DataNode$DataXceiver: 10.251.123.20:50010:Got exception while serving blk_-5766052958854829180 to /10.251.203.129:
+081109 223554 3612 WARN dfs.DataNode$DataXceiver: 10.250.6.223:50010:Got exception while serving blk_-5766052958854829180 to /10.251.214.175:
+081109 223606 3582 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.91.159:
+081109 223606 3616 WARN dfs.DataNode$DataXceiver: 10.250.6.223:50010:Got exception while serving blk_-5766052958854829180 to /10.251.67.4:
+081109 223608 3587 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.39.144:
+081109 223610 3588 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.31.160:
+081109 223611 3577 INFO dfs.DataNode$DataXceiver: 10.251.91.159:50010 Served block blk_-5766052958854829180 to /10.251.91.159
+081109 223625 3593 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.250.14.196:
+081109 223630 3598 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.197.226:
+081109 223631 3599 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.91.159:
+081109 223633 3681 WARN dfs.DataNode$DataXceiver: 10.251.123.20:50010:Got exception while serving blk_-5766052958854829180 to /10.251.30.6:
+081109 223642 3602 WARN dfs.DataNode$DataXceiver: 10.251.91.159:50010:Got exception while serving blk_-5766052958854829180 to /10.251.91.159:
+081109 223644 3686 WARN dfs.DataNode$DataXceiver: 10.251.123.20:50010:Got exception while serving blk_-5766052958854829180 to /10.251.214.130:

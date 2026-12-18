@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "case": "empty JSON text",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "whitespace-only text",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "JSON text is a number",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "JSON without 'text' key",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "malformed JSON body",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "non-HDFS text (Apache log)",
+      "status": 422,
+      "error": "No line matches the HDFS log format 'yymmdd HHMMSS pid LEVEL component: message'.",
+      "rejected": true
+    },
+    {
+      "case": "HDFS lines without block IDs",
+      "status": 422,
+      "error": "No HDFS block IDs (blk_...) found in the input.",
+      "rejected": true
+    },
+    {
+      "case": "upload with .csv extension",
+      "status": 415,
+      "error": "Only .log or .txt files are accepted.",
+      "rejected": true
+    },
+    {
+      "case": "binary upload named .log",
+      "status": 415,
+      "error": "File is not UTF-8 text.",
+      "rejected": true
+    },
+    {
+      "case": "upload over 25 MB",
+      "status": 413,
+      "error": "Upload larger than 25 MB.",
+      "rejected": true
+    },
+    {
+      "case": "no text and no file",
+      "status": 400,
+      "error": "No log text supplied (empty input).",
+      "rejected": true
+    },
+    {
+      "case": "over 200,000 lines",
+      "status": 413,
+      "error": "Too many lines (200001 > 200000).",
+      "rejected": true
+    }
+  ]
+}

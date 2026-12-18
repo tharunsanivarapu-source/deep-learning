@@ -1,0 +1,98 @@
+{
+  "project": "System Log Anomalies",
+  "dataset": "HDFS_v1",
+  "seed": 42,
+  "window": 10,
+  "cpu_budget": {
+    "drain_lines": 600000,
+    "blocks": 8000,
+    "score_blocks": 1200,
+    "score_events_per_block": 160,
+    "train_windows": 20000,
+    "val_windows": 4000
+  },
+  "embedding_dim": 16,
+  "hidden": 16,
+  "layers": 1,
+  "PAD": 0,
+  "UNK": 1,
+  "vocab_size": 35,
+  "threshold": 3.373075246810913,
+  "threshold_rule": "99th percentile of normal validation block scores",
+  "parser": {
+    "drain_sim_th": 0.4,
+    "drain_depth": 4,
+    "drain_max_children": 100,
+    "masking": [
+      "BLOCK",
+      "IP",
+      "NUM"
+    ],
+    "engine": "drain3==0.9.11",
+    "cpu_parse_lines": 600000
+  },
+  "score_rule": "max event -log P(actual event) per block",
+  "bigram_k": 0.001,
+  "metrics": {
+    "lstm": {
+      "precision": 0.08072916666666667,
+      "recall": 0.5740740740740741,
+      "f1": 0.14155251141552513,
+      "tp": 31,
+      "fp": 353,
+      "fn": 23,
+      "tn": 793
+    },
+    "bigram": {
+      "precision": 0.5555555555555556,
+      "recall": 0.2777777777777778,
+      "f1": 0.3703703703703704,
+      "tp": 15,
+      "fp": 12,
+      "fn": 39,
+      "tn": 1134
+    },
+    "pr_auc": 0.4240652411642004,
+    "false_alerts_per_1000_normal": 445.1450189155107,
+    "alerts_per_1000_blocks": 320.0
+  },
+  "training": {
+    "history": {
+      "train": [
+        3.129415480804443,
+        1.9137741279602052
+      ],
+      "val": [
+        2.3424044494628906,
+        1.5776172485351563
+      ]
+    },
+    "best_epoch": 2,
+    "train_seconds": 0.7,
+    "train_windows": 20000,
+    "val_windows": 4000,
+    "torch": "2.15.0+cu132"
+  },
+  "trace_stats": {
+    "blocks_available": 36305,
+    "blocks": 8000,
+    "anomalous": 391,
+    "median_len": 16.0,
+    "max_len": 279
+  },
+  "split_counts": {
+    "train": [
+      4800,
+      229
+    ],
+    "validation": [
+      1200,
+      54
+    ],
+    "test": [
+      1600,
+      89
+    ]
+  },
+  "test_policy": "Labelled test split untouched in Milestone 2."
+}

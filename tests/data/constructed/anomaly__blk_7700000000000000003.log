@@ -1,0 +1,6 @@
+261216 094500 21 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/student/coursework/_temporary/part-00009. blk_7700000000000000003
+261216 094500 321 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000003 src: /192.168.10.31:43001 dest: /192.168.10.31:50010
+261216 094500 322 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000003 src: /192.168.10.31:43002 dest: /192.168.10.32:50010
+261216 094501 323 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000003 src: /192.168.10.32:43003 dest: /192.168.10.33:50010
+261216 094520 323 ERROR dfs.DataNode$BlockReceiver: Checksum verification failed for blk_7700000000000000003 at offset 4096 on volume /data/disk3
+261216 094520 323 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_7700000000000000003 terminating

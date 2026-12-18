@@ -1,0 +1,16 @@
+081109 212001 1861 INFO dfs.DataNode$DataXceiver: Receiving block blk_7703529261737935268 src: /10.251.107.196:60995 dest: /10.251.107.196:50010
+081109 212001 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001451_0/part-01451. blk_7703529261737935268
+081109 212002 1866 INFO dfs.DataNode$DataXceiver: Receiving block blk_7703529261737935268 src: /10.251.107.196:34607 dest: /10.251.107.196:50010
+081109 212002 1872 INFO dfs.DataNode$DataXceiver: Receiving block blk_7703529261737935268 src: /10.251.39.242:42803 dest: /10.251.39.242:50010
+081109 212046 1864 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_7703529261737935268 terminating
+081109 212046 1864 INFO dfs.DataNode$PacketResponder: Received block blk_7703529261737935268 of size 67108864 from /10.251.107.196
+081109 212046 1867 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7703529261737935268 terminating
+081109 212046 1867 INFO dfs.DataNode$PacketResponder: Received block blk_7703529261737935268 of size 67108864 from /10.251.107.196
+081109 212046 1873 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_7703529261737935268 terminating
+081109 212046 1873 INFO dfs.DataNode$PacketResponder: Received block blk_7703529261737935268 of size 67108864 from /10.251.39.242
+081109 212046 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.39.242:50010 is added to blk_7703529261737935268 size 67108864
+081109 212046 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.66.102:50010 is added to blk_7703529261737935268 size 67108864
+081109 212046 32 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.107.196:50010 is added to blk_7703529261737935268 size 67108864
+081109 223058 3552 WARN dfs.DataNode$DataXceiver: 10.251.66.102:50010:Got exception while serving blk_7703529261737935268 to /10.250.5.237:
+081109 223108 3553 INFO dfs.DataNode$DataXceiver: 10.251.66.102:50010 Served block blk_7703529261737935268 to /10.250.5.237
+081109 223243 3593 WARN dfs.DataNode$DataXceiver: 10.251.39.242:50010:Got exception while serving blk_7703529261737935268 to /10.251.122.38:

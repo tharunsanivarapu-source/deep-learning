@@ -1,0 +1,13 @@
+261216 091500 21 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/student/coursework/_temporary/part-00007. blk_7700000000000000001
+261216 091500 301 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000001 src: /192.168.10.11:41001 dest: /192.168.10.11:50010
+261216 091500 302 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000001 src: /192.168.10.11:41002 dest: /192.168.10.12:50010
+261216 091501 303 INFO dfs.DataNode$DataXceiver: Receiving block blk_7700000000000000001 src: /192.168.10.12:41003 dest: /192.168.10.13:50010
+261216 091530 303 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_7700000000000000001 terminating
+261216 091530 303 INFO dfs.DataNode$PacketResponder: Received block blk_7700000000000000001 of size 67108864 from /192.168.10.12
+261216 091530 302 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_7700000000000000001 terminating
+261216 091530 302 INFO dfs.DataNode$PacketResponder: Received block blk_7700000000000000001 of size 67108864 from /192.168.10.11
+261216 091530 301 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_7700000000000000001 terminating
+261216 091530 301 INFO dfs.DataNode$PacketResponder: Received block blk_7700000000000000001 of size 67108864 from /192.168.10.11
+261216 091531 22 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 192.168.10.13:50010 is added to blk_7700000000000000001 size 67108864
+261216 091531 22 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 192.168.10.12:50010 is added to blk_7700000000000000001 size 67108864
+261216 091531 23 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 192.168.10.11:50010 is added to blk_7700000000000000001 size 67108864

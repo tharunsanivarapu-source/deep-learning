@@ -1,0 +1,15 @@
+081109 212322 1981 INFO dfs.DataNode$DataXceiver: Receiving block blk_8994966168110607541 src: /10.251.43.147:43580 dest: /10.251.43.147:50010
+081109 212322 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001796_0/part-01796. blk_8994966168110607541
+081109 212323 1975 INFO dfs.DataNode$DataXceiver: Receiving block blk_8994966168110607541 src: /10.251.43.147:60594 dest: /10.251.43.147:50010
+081109 212324 1959 INFO dfs.DataNode$DataXceiver: Receiving block blk_8994966168110607541 src: /10.251.29.239:38311 dest: /10.251.29.239:50010
+081109 212341 1960 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_8994966168110607541 terminating
+081109 212341 1960 INFO dfs.DataNode$PacketResponder: Received block blk_8994966168110607541 of size 67108864 from /10.251.29.239
+081109 212341 1976 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8994966168110607541 terminating
+081109 212341 1976 INFO dfs.DataNode$PacketResponder: Received block blk_8994966168110607541 of size 67108864 from /10.251.43.147
+081109 212341 1982 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_8994966168110607541 terminating
+081109 212341 1982 INFO dfs.DataNode$PacketResponder: Received block blk_8994966168110607541 of size 67108864 from /10.251.43.147
+081109 212341 34 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.31.160:50010 is added to blk_8994966168110607541 size 67108864
+081109 212341 34 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.43.147:50010 is added to blk_8994966168110607541 size 67108864
+081109 212341 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.29.239:50010 is added to blk_8994966168110607541 size 67108864
+081109 224435 3596 WARN dfs.DataNode$DataXceiver: 10.251.31.160:50010:Got exception while serving blk_8994966168110607541 to /10.250.14.38:
+081109 224506 3597 INFO dfs.DataNode$DataXceiver: 10.251.31.160:50010 Served block blk_8994966168110607541 to /10.250.14.38

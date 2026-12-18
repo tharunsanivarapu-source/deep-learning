@@ -1,0 +1,13 @@
+081110 000417 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/sortrand/_temporary/_task_200811092030_0002_r_000181_0/part-00181. blk_-6891208874033407877
+081110 000417 4536 INFO dfs.DataNode$DataXceiver: Receiving block blk_-6891208874033407877 src: /10.251.107.242:47507 dest: /10.251.107.242:50010
+081110 000418 4500 INFO dfs.DataNode$DataXceiver: Receiving block blk_-6891208874033407877 src: /10.251.110.68:43487 dest: /10.251.110.68:50010
+081110 000418 4561 INFO dfs.DataNode$DataXceiver: Receiving block blk_-6891208874033407877 src: /10.251.107.242:58234 dest: /10.251.107.242:50010
+081110 000452 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.107.242:50010 is added to blk_-6891208874033407877 size 67108864
+081110 000452 34 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.110.68:50010 is added to blk_-6891208874033407877 size 67108864
+081110 000452 34 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.193.175:50010 is added to blk_-6891208874033407877 size 67108864
+081110 000452 4501 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_-6891208874033407877 terminating
+081110 000452 4501 INFO dfs.DataNode$PacketResponder: Received block blk_-6891208874033407877 of size 67108864 from /10.251.110.68
+081110 000452 4537 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_-6891208874033407877 terminating
+081110 000452 4537 INFO dfs.DataNode$PacketResponder: Received block blk_-6891208874033407877 of size 67108864 from /10.251.107.242
+081110 000452 4562 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_-6891208874033407877 terminating
+081110 000452 4562 INFO dfs.DataNode$PacketResponder: Received block blk_-6891208874033407877 of size 67108864 from /10.251.107.242

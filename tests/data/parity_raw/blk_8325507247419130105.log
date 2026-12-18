@@ -1,0 +1,29 @@
+081109 211923 1788 INFO dfs.DataNode$DataXceiver: Receiving block blk_8325507247419130105 src: /10.251.42.207:49444 dest: /10.251.42.207:50010
+081109 211923 30 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: /user/root/rand/_temporary/_task_200811092030_0001_m_001646_0/part-01646. blk_8325507247419130105
+081109 211924 1805 INFO dfs.DataNode$DataXceiver: Receiving block blk_8325507247419130105 src: /10.251.30.179:46530 dest: /10.251.30.179:50010
+081109 211924 1842 INFO dfs.DataNode$DataXceiver: Receiving block blk_8325507247419130105 src: /10.251.42.207:57920 dest: /10.251.42.207:50010
+081109 212002 1790 INFO dfs.DataNode$PacketResponder: PacketResponder 2 for block blk_8325507247419130105 terminating
+081109 212002 1790 INFO dfs.DataNode$PacketResponder: Received block blk_8325507247419130105 of size 67108864 from /10.251.42.207
+081109 212002 1806 INFO dfs.DataNode$PacketResponder: PacketResponder 0 for block blk_8325507247419130105 terminating
+081109 212002 1806 INFO dfs.DataNode$PacketResponder: Received block blk_8325507247419130105 of size 67108864 from /10.251.30.179
+081109 212002 1843 INFO dfs.DataNode$PacketResponder: PacketResponder 1 for block blk_8325507247419130105 terminating
+081109 212002 1843 INFO dfs.DataNode$PacketResponder: Received block blk_8325507247419130105 of size 67108864 from /10.251.42.207
+081109 212002 26 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.42.207:50010 is added to blk_8325507247419130105 size 67108864
+081109 212002 27 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.30.179:50010 is added to blk_8325507247419130105 size 67108864
+081109 212002 33 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.251.111.37:50010 is added to blk_8325507247419130105 size 67108864
+081109 213853 2541 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.39.160:
+081109 223638 3548 WARN dfs.DataNode$DataXceiver: 10.251.111.37:50010:Got exception while serving blk_8325507247419130105 to /10.251.199.86:
+081109 223745 3555 WARN dfs.DataNode$DataXceiver: 10.251.111.37:50010:Got exception while serving blk_8325507247419130105 to /10.251.110.160:
+081109 223806 3556 INFO dfs.DataNode$DataXceiver: 10.251.111.37:50010 Served block blk_8325507247419130105 to /10.251.111.37
+081109 223813 3649 WARN dfs.DataNode$DataXceiver: 10.251.30.179:50010:Got exception while serving blk_8325507247419130105 to /10.250.17.177:
+081109 223814 3554 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.126.227:
+081109 223817 3560 WARN dfs.DataNode$DataXceiver: 10.251.111.37:50010:Got exception while serving blk_8325507247419130105 to /10.251.111.37:
+081109 223829 3559 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.199.150:
+081109 223836 3653 WARN dfs.DataNode$DataXceiver: 10.251.30.179:50010:Got exception while serving blk_8325507247419130105 to /10.251.70.37:
+081109 223842 3560 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.111.130:
+081109 223907 3662 WARN dfs.DataNode$DataXceiver: 10.251.30.179:50010:Got exception while serving blk_8325507247419130105 to /10.251.194.147:
+081109 223908 3567 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.42.207:
+081109 223911 3564 WARN dfs.DataNode$DataXceiver: 10.251.111.37:50010:Got exception while serving blk_8325507247419130105 to /10.251.90.239:
+081109 223912 3565 WARN dfs.DataNode$DataXceiver: 10.251.111.37:50010:Got exception while serving blk_8325507247419130105 to /10.251.27.63:
+081109 223940 3576 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.251.26.131:
+081109 223958 3582 WARN dfs.DataNode$DataXceiver: 10.251.42.207:50010:Got exception while serving blk_8325507247419130105 to /10.250.10.6:

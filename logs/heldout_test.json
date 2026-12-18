@@ -1,0 +1,14 @@
+{
+  "split": "chronological test split (last 20% of the 8,000 CPU-budget blocks), untouched in Milestone 2",
+  "n_blocks": 1600,
+  "anomalous": 89,
+  "tp": 62,
+  "fp": 586,
+  "fn": 27,
+  "tn": 925,
+  "precision": 0.09567901234567901,
+  "recall": 0.6966292134831461,
+  "f1": 0.16824966078697423,
+  "pr_auc": 0.08877502904328521,
+  "false_alerts_per_1000_normal": 633.5135135135135
+}
